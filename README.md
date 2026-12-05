@@ -1,34 +1,65 @@
-## Hello 👋🏼, I'm devnabibia
+# Dennis Nangendo
 
-I am a detail-oriented **Software Engineer** who loves building quality applications using JavaScript, python, typescript and its frameworks.
-I started my journey in 2016, after attending my first tech event with Andela, a community I joined while studying computer science at Rongo University.
+**Backend-focused Software Engineer** · Nairobi, Kenya
 
-Since graduation, I've put my skills to the test and gained hands-on Frontend and backend work experience by contributing to a couple of projects.
-I also frequently publish a variety of articles about my experiences as a Guest Writer or on my [medium blog](https://medium.com/devnabibia) and when I'm not doing any of these things,
-you'd find me with my chess board..
+I’m Dennis Nangendo, a software engineer with a bachelor’s degree in Computer Science from Rongo University. I build software around real operational problems, with a focus on backend engineering, APIs, system design, payments, financial workflows, real-time communication and business operations.
 
-- 🌍  I'm based in Nairobi, Kenya
-- ⚡ i am currently learning Machine learning and Cybersecurity
-- 🧠  **Take a peek at my [Portfolio](https://portfolio-devnabibia.vercel.app/) and see what I've been up to**.
-- ✉️  You can contact me at [nangendodennis@gmail.com](mailto:nangendodennis@gmail.com)
-- 🤝  I'm open to collaborating on interesting projects, say hi on [Twitter](https://twitter.com/devnabibia) or [LinkedIn](https://www.linkedin.com/in/dennis-nangendo/)
+My work spans Go services, PostgreSQL-backed applications, WebSockets, cloud deployments and full-stack product development. I care about understanding a domain before modelling it in code, designing maintainable systems, testing important workflows and keeping software dependable in production.
 
-### Skills
+- 🌍 Based in Nairobi, Kenya
+- 🎓 BSc Computer Science, Rongo University
+- 💻 Focus: Backend engineering, Go, APIs, distributed systems and system design
+- ✍️ Writing on [Medium](https://medium.com/@devnabibia)
+- 🌐 [Portfolio](https://portfolio-devnabibia.vercel.app/)
+- 📫 [nangendodennis@gmail.com](mailto:nangendodennis@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/dennis-nangendo/)
+- 🐦 [X](https://x.com/devnabibia)
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a>
-<a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a>
-<a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" /></a>
-<a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-</p>
+## Selected projects
 
+| Project | What it does | Stack / focus |
+|---|---|---|
+| [WSChat](https://github.com/devnabibia/wschat) | Real-time communication platform with live messaging | Go, WebSockets, TypeScript, PostgreSQL, WebRTC |
+| [Finance Tracker](https://github.com/devnabibia/finance_tracker) | Personal finance app for accounts, transactions and spending insights | Go, Svelte, TypeScript, PostgreSQL |
+| [Fursa](https://github.com/devnabibia/Fursa) | Kenya-focused jobs and recruitment platform | Go, Svelte, TypeScript, PostgreSQL |
+| [TouchIn](https://github.com/devnabibia/TouchIn) | Multi-branch inventory, stock, sales and reporting system | Go, SQLite, REST APIs |
+| [OptechLS](https://github.com/devnabibia/optechLs) | Shop, product stock and order-management application | Svelte, TypeScript |
+| [Invoicer](https://github.com/devnabibia/invoicer) | Invoicing with M-Pesa payment links and payment reminders | Go, M-Pesa, SMS, email |
+| [MartPro](https://github.com/devnabibia/MartPro) | Point of sale and inventory management | Go, React, TypeScript |
+| [Wisdom TCP Server](https://github.com/devnabibia/wisdom-tcp-server) | TCP quote server using Proof of Work as a resource-cost mechanism | Go, TCP, Proof of Work |
 
+Explore more work in my [GitHub repositories](https://github.com/devnabibia).
+
+## Technical skills
+
+- **Languages:** Go, Python, TypeScript, SQL
+- **Frameworks & web:** Fiber, Node.js, React, Svelte
+- **Data & infrastructure:** PostgreSQL, SQLite, Docker, Kubernetes, Linux, GitHub Actions
+- **Protocols & messaging:** REST APIs, WebSockets, MQTT, SMS
+- **Payments:** M-Pesa / Safaricom Daraja
+- **Practices:** System design, API design, unit testing, CI/CD
+
+## Experience
+
+- **Freelance Software & Network Engineer · Self-employed** — Nov 2024–Present  
+  Building backend services and business applications, supporting networks and cloud infrastructure, improving database performance, and implementing secure systems. Recent work includes Go-based payment and invoicing workflows, real-time messaging, and point-of-sale and inventory software.
+
+- **Backend Engineer · EventFlutter** — 2023–2024  
+  Worked on an event marketplace where creators book vendors and venues. The platform involved deposits, milestone payments, escrow workflows, quote negotiation, KYC and dispute handling.
+
+- **Intern Software Engineer · Dessra Ventures** — 2022–2023  
+  Contributed to fleet, battery intelligence and management systems; built data ingestion and notification services; worked with WebSockets, MQTT, M-Pesa Daraja, USSD and SMS integrations, testing and CI/CD.
+
+## Writing
+
+I write about backend development, APIs, authentication and the engineering lessons behind building software.
+
+- [Implementing WebSockets in Golang: Real-Time Communication for Modern Applications](https://medium.com/@devnabibia/implementing-websockets-in-golang-real-time-communication-for-modern-applications-aaa1e5e45e72)
+- [Fetching dynamically structured data in a CMS with GraphQL](https://medium.com/@devnabibia/fetching-dynamically-structured-data-in-a-cms-with-graphql-0180d7c95bdd)
+- [Building an OTP Verification System with Node.js and MongoDB](https://medium.com/@devnabibia/building-an-otp-verification-system-with-node-js-and-mongodb-675c3e424cf1)
+- [Authentication and Authorization concepts you must know](https://medium.com/@devnabibia/authentication-and-authorization-concepts-you-must-know-38bd9c367ec0)
+- [More articles on Medium](https://medium.com/@devnabibia)
+
+---
+
+I’m open to collaborating on thoughtful software projects, especially backend systems, developer tools, fintech and products solving practical problems.
