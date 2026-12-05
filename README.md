@@ -9,8 +9,8 @@ My work spans Go services, PostgreSQL-backed applications, WebSockets, cloud dep
 - 🌍 Based in Nairobi, Kenya
 - 🎓 BSc Computer Science, Rongo University
 - 💻 Focus: Backend engineering, Go, APIs, distributed systems and system design
+- 🌐 **[Visit my portfolio](https://www.nabibia.co.ke)** · [Portfolio source code](https://github.com/devnabibia/nabibia02)
 - ✍️ Writing on [Medium](https://medium.com/@devnabibia)
-- 🌐 [Portfolio](https://portfolio-devnabibia.vercel.app/)
 - 📫 [nangendodennis@gmail.com](mailto:nangendodennis@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/dennis-nangendo/)
 - 🐦 [X](https://x.com/devnabibia)
